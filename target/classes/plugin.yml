@@ -1,0 +1,11 @@
+main: cs.crownedcomedian.gardentools.GardenTools
+version: 1.0.0
+name: GardenTools
+author: CrownedComedian
+description: A Minecraft plugin with various gardening tools
+api-version: 1.21
+commands:
+  chop:
+    usage: /<command>
+  greenthumb:
+    usage: /<command>
